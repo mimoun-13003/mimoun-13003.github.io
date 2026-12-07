@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamadi Mimoun – Portfolio BTS SIO SISR</title>
+<meta name="description" content="Portfolio professionnel de Hamadi Mimoun, étudiant en BTS SIO option SISR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b1e;--panel:#14143a;--pink:#ff2e97;--cyan:#00f0ff;--yellow:#ffe347;--green:#39ff14;--text:#e8e8ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'VT323',monospace;font-size:22px;line-height:1.35;
+background-image:linear-gradient(rgba(0,240,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.05) 1px,transparent 1px);background-size:32px 32px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.18) 2px 4px);z-index:99}
+h1,h2,h3,.px{font-family:'Press Start 2P',monospace;line-height:1.5}
+a{color:var(--cyan)}
+nav{position:sticky;top:0;z-index:50;background:#05051399;backdrop-filter:blur(6px);border-bottom:4px solid var(--pink);display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 16px;justify-content:center}
+nav a{font-family:'Press Start 2P',monospace;font-size:10px;text-decoration:none;color:var(--text);padding:6px 8px}
+nav a:hover{color:var(--bg);background:var(--yellow)}
+section{max-width:1000px;margin:0 auto;padding:56px 16px}
+h2{font-size:18px;color:var(--yellow);text-shadow:3px 3px 0 var(--pink);margin-bottom:28px}
+h2::before{content:"▶ ";color:var(--green)}
+.hero{text-align:center;padding-top:80px}
+.hero h1{font-size:clamp(20px,5vw,40px);color:var(--cyan);text-shadow:4px 4px 0 var(--pink)}
+.hero p{font-size:26px}
+.blink{animation:b 1s steps(2) infinite;font-family:'Press Start 2P';font-size:14px;color:var(--yellow)}
+@keyframes b{50%{opacity:0}}
+.btn{display:inline-block;font-family:'Press Start 2P';font-size:12px;text-decoration:none;color:var(--bg);background:var(--green);padding:14px 18px;border:4px solid #fff;box-shadow:6px 6px 0 var(--pink);margin:8px}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--pink)}
+.card{background:var(--panel);border:4px solid var(--cyan);box-shadow:8px 8px 0 #000;padding:20px;margin-bottom:24px}
+.card h3{font-size:13px;color:var(--pink);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+table{width:100%;border-collapse:collapse;background:var(--panel)}
+th,td{border:3px solid var(--cyan);padding:8px;text-align:left;vertical-align:top}
+th{font-family:'Press Start 2P';font-size:10px;color:var(--yellow)}
+.bar{display:inline-block;width:120px;height:14px;border:3px solid #fff;background:#000;vertical-align:middle}
+.bar i{display:block;height:100%;background:var(--green)}
+.lvl{display:block;font-size:18px;color:var(--yellow)}
+.todo{color:var(--yellow);border-bottom:2px dashed var(--yellow)}
+.tag{display:inline-block;background:var(--pink);color:#fff;font-family:'Press Start 2P';font-size:9px;padding:4px 6px;margin:2px}
+dl{margin:0}dt{color:var(--cyan);font-family:'Press Start 2P';font-size:10px;margin-top:12px}dd{margin:4px 0 0}
+dd ul{margin:4px 0;padding-left:22px}
+.schema{margin:14px 0 0;border:3px solid var(--pink);background:#070718;padding:10px}
+.schema svg{display:block;width:100%;height:auto}
+.schema text{font-family:'VT323',monospace;font-size:18px;fill:#e8e8ff;text-anchor:middle}
+.schema .t1{fill:#ff2e97;font-size:20px}
+.schema .lb{fill:#39ff14;font-size:17px}
+.schema .lc{fill:#00f0ff;font-size:17px}
+.schema figcaption{font-size:18px;padding-top:6px;color:var(--cyan)}
+.term{background:#000;border:3px solid var(--green);color:var(--green);padding:10px 12px;margin:14px 0 0;font-family:'VT323',monospace;font-size:19px;overflow-x:auto;white-space:pre}
+.term span{color:var(--yellow)}
+.term-title{font-family:'Press Start 2P';font-size:9px;color:var(--yellow);margin-top:14px}
+.synth td,.synth th{text-align:center}
+.synth td:first-child{text-align:left}
+.ok{color:var(--green);font-family:'Press Start 2P';font-size:12px}
+footer{text-align:center;padding:32px;border-top:4px solid var(--pink);font-family:'Press Start 2P';font-size:10px}
+@media(max-width:640px){body{font-size:20px}th,td{padding:6px}.bar{width:70px}table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigation principale">
+<a href="#accueil">Accueil</a><a href="#profil">Profil</a><a href="#competences">Compétences</a><a href="#outils">Outils</a>
+<a href="#projets">Projets</a><a href="#stage">Stages</a><a href="#synthese">Synthèse</a><a href="#veille">Veille</a><a href="#conclusion">Bilan</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil" class="hero">
+<p class="px" style="font-size:12px;color:var(--green)">PLAYER 1</p>
+<h1>HAMADI MIMOUN</h1>
+<p>Étudiant BTS SIO 2<sup>e</sup> année – option <b style="color:var(--green)">SISR</b><br>Systèmes, réseaux et infrastructures</p>
+<p class="blink">— PRESS START —</p>
+<a class="btn" href="#projets">Voir mes projets</a><a class="btn" href="#contact" style="background:var(--yellow)">Me contacter</a>
+</section>
+
+<section id="profil">
+<h2>Profil &amp; projet pro</h2>
+<div class="grid">
+<div class="card"><h3>Qui suis-je ?</h3>
+<img src="photo.jpg" alt="Photo de Hamadi Mimoun" style="float:right;width:120px;height:150px;object-fit:cover;border:4px solid var(--pink);margin:0 0 8px 12px" onerror="this.style.display='none'">
+<p>Je m'appelle Hamadi Mimoun, étudiant en 2<sup>e</sup> année de BTS SIO option SISR au lycée Marie Curie à Marseille.</p>
+<p>J'ai obtenu un Bac Pro SN option RISC (Réseaux Informatiques et Systèmes Communicants), qui m'a donné mes premières bases en réseaux et systèmes.</p>
+<p>Ce qui m'attire dans le SISR, c'est la partie concrète des réseaux : configurer des switchs et des équipements réseau, et comprendre comment on gère et fait fonctionner le réseau d'une entreprise au quotidien.</p>
+<p>Passionné de jeux vidéo depuis longtemps (d'où le style rétro de ce site), c'est en m'intéressant au matériel et aux parties en ligne que j'ai voulu comprendre comment fonctionnent les réseaux. Je veux maintenant progresser en <b>scripts d'automatisation</b> et en <b>sécurité des réseaux</b>.</p></div>
+<div class="card"><h3>Objectif après le BTS</h3>
+<p>Poursuivre mes études en <b>licence professionnelle SARII</b> (Systèmes, Administration Réseaux et Infrastructures Informatiques), idéalement en <b>alternance</b>. Cette licence me permettra d'approfondir l'administration des réseaux et des infrastructures, tout en gagnant de l'expérience en entreprise pour viser un poste d'administrateur systèmes et réseaux.</p>
+<h3>Parcours</h3>
+<dl><dt>BTS SIO option SISR</dt><dd>Lycée Marie Curie, Marseille (2<sup>e</sup> année)</dd>
+<dt>Baccalauréat professionnel SN option RISC</dt><dd>Réseaux informatiques et systèmes communicants</dd>
+<dt>BAFA complet</dt><dd>Animation, responsabilité et travail en équipe</dd>
+<dt>Brevet des collèges</dt><dd>Mention assez bien</dd>
+<dt>Langues</dt><dd>Français (langue maternelle), arabe (courant), anglais (niveau B1, lecture de documentation technique)</dd></dl></div>
+</div>
+</section>
+
+<section id="competences">
+<h2>Compétences</h2>
+<p>Niveaux : Débutant → Intermédiaire → Bon → Avancé. Chaque niveau est justifié par un exemple concret.</p>
+<table>
+<tr><th>Compétence</th><th>Niveau</th><th>Exemple concret</th></tr>
+<tr><td>Support utilisateurs et gestion de parc</td><td><span class="bar"><i style="width:85%"></i></span><span class="lvl">Avancé</span></td><td>Support N1/N2 en stage (Compass, Département 13), tickets GLPI, inventaire OCS (projet 2).</td></tr>
+<tr><td>Réseaux (adressage, VLAN, routage, DNS, DHCP)</td><td><span class="bar"><i style="width:75%"></i></span><span class="lvl">Bon</span></td><td>Services DHCP et DNS (projet 1), VLAN et routage inter-VLAN sur Packet Tracer.</td></tr>
+<tr><td>Administration Windows Server (AD, GPO)</td><td><span class="bar"><i style="width:70%"></i></span><span class="lvl">Bon</span></td><td>Domaine Active Directory en TP (OU, utilisateurs, groupes, GPO), gestion de comptes en stage.</td></tr>
+<tr><td>Virtualisation</td><td><span class="bar"><i style="width:70%"></i></span><span class="lvl">Bon</span></td><td>Labos VirtualBox en réseau interne (projet 1), VM Debian sur Proxmox (projet 3).</td></tr>
+<tr><td>Administration Linux</td><td><span class="bar"><i style="width:55%"></i></span><span class="lvl">Intermédiaire</span></td><td>Serveurs Debian : OCS Inventory (projet 2), Apache (projet 3), droits et services.</td></tr>
+<tr><td>Cybersécurité (droits, pare-feu, durcissement)</td><td><span class="bar"><i style="width:50%"></i></span><span class="lvl">Intermédiaire</span></td><td>HTTPS et droits sur le serveur web (projet 3), veille sur la sécurisation des switchs.</td></tr>
+<tr><td>Supervision et diagnostic</td><td><span class="bar"><i style="width:50%"></i></span><span class="lvl">Intermédiaire</span></td><td>Diagnostic réseau (ipconfig, ping, nslookup, tracert) en TP et en stage, diagnostic de pannes matérielles.</td></tr>
+<tr><td>Sauvegarde et restauration</td><td><span class="bar"><i style="width:35%"></i></span><span class="lvl">Débutant</span></td><td>Sauvegarde et restauration de VM sur Proxmox en TP.</td></tr>
+<tr><td>Scripts (PowerShell / Bash)</td><td><span class="bar"><i style="width:30%"></i></span><span class="lvl">Débutant</span></td><td>Script PowerShell de création d'utilisateurs AD depuis un fichier CSV en TP. Axe de progression prioritaire.</td></tr>
+</table>
+</section>
+
+<section id="outils">
+<h2>Outils &amp; environnements</h2>
+<div class="grid">
+<div class="card"><h3>Cisco Packet Tracer</h3><p>Utilité : simuler et configurer des réseaux (switchs, routeurs, VLAN).<br>Contexte : TP de BTS<br>Niveau : Bon<br>Réalisation : réseau multi-VLAN avec routage inter-VLAN et serveur DHCP.</p></div>
+<div class="card"><h3>Linux (Debian)</h3><p>Utilité : administration de serveurs en ligne de commande.<br>Contexte : TP et projets 2 et 3<br>Niveau : Intermédiaire<br>Réalisation : serveur web Apache, serveur OCS Inventory.</p></div>
+<div class="card"><h3>Windows Server</h3><p>Utilité : annuaire Active Directory, comptes, GPO, services réseau.<br>Contexte : TP, projet 1, stage<br>Niveau : Bon<br>Réalisation : domaine, OU, utilisateurs, GPO, rôles DHCP et DNS.</p></div>
+<div class="card"><h3>VirtualBox</h3><p>Utilité : créer des machines virtuelles pour tester des systèmes.<br>Contexte : TP et projet 1<br>Niveau : Bon<br>Réalisation : labo serveur + clients en réseau interne.</p></div>
+<div class="card"><h3>Proxmox</h3><p>Utilité : hyperviseur pour virtualiser des serveurs.<br>Contexte : TP et projet 3<br>Niveau : Intermédiaire<br>Réalisation : création de VM Debian, snapshots et sauvegardes.</p></div>
+<div class="card"><h3>GLPI</h3><p>Utilité : gestion de parc informatique et ticketing.<br>Contexte : projet 2 et stage<br>Niveau : Bon<br>Réalisation : suivi de tickets d'incident, inventaire relié à OCS.</p></div>
+<div class="card"><h3>OCS Inventory</h3><p>Utilité : inventaire automatique du matériel et des logiciels.<br>Contexte : projet 2<br>Niveau : Intermédiaire<br>Réalisation : serveur OCS et déploiement d'agents sur les postes.</p></div>
+</div>
+</section>
+
+<section id="projets">
+<h2>Projets de formation</h2>
+
+<article class="card">
+<h3>PROJET 1 – Mise en place des services DHCP et DNS</h3>
+<span class="tag">DHCP</span><span class="tag">DNS</span><span class="tag">INDIVIDUEL</span><span class="tag">1re ANNÉE</span>
+<dl>
+<dt>Contexte et besoin</dt><dd>Dans le cadre d'un TP, une PME fictive d'une trentaine de postes configurait ses adresses IP à la main, ce qui provoquait des conflits d'adresses et des erreurs. Le besoin : distribuer automatiquement la configuration IP (DHCP) et permettre de joindre les machines par leur nom (DNS).</dd>
+<dt>Objectifs et contraintes</dt><dd><ul>
+<li>Plan d'adressage en 192.168.10.0/24 : serveurs et imprimantes en adresses fixes, clients en dynamique.</li>
+<li>Étendue DHCP de .100 à .200, avec une réservation pour l'imprimante.</li>
+<li>Options DHCP : passerelle, serveur DNS et nom de domaine.</li>
+<li>Zone DNS directe et inverse pour le domaine <code>entreprise.local</code>.</li></ul></dd>
+<dt>Environnement</dt><dd>Windows Server 2022 et deux clients Windows 10, en machines virtuelles VirtualBox sur un réseau interne.</dd>
+<dt>Travail réalisé</dt><dd>Installation des rôles DHCP et DNS, création et activation de l'étendue, création des zones et des enregistrements (A, PTR, CNAME), ajout d'un redirecteur vers un DNS public, puis tests sur les clients.</dd>
+<dt>Ma contribution personnelle</dt><dd>Projet réalisé seul, de la conception du plan d'adressage jusqu'aux tests et à la documentation.</dd>
+<dt>Difficultés et solutions</dt><dd><ul>
+<li>Les clients recevaient une adresse en 169.254.x.x : la carte réseau était en mode NAT. Je l'ai passée en réseau interne pour que les clients joignent mon serveur DHCP.</li>
+<li><code>nslookup</code> affichait « serveur inconnu » : la zone inverse manquait. Je l'ai créée avec les enregistrements PTR.</li></ul></dd>
+<dt>Résultat</dt><dd>Les clients obtiennent automatiquement leur configuration (vérifiée avec <code>ipconfig /all</code>) et résolvent les noms des serveurs (vérifié avec <code>nslookup</code> et <code>ping</code>).
+<figure class="schema"><svg viewBox="0 0 600 225" role="img" aria-label="Schéma : serveur Windows Server DHCP et DNS relié à deux clients et une imprimante sur un réseau interne">
+<rect x="200" y="8" width="200" height="76" fill="#14143a" stroke="#00f0ff" stroke-width="3"/>
+<text x="300" y="32" class="t1">SRV-AD01</text><text x="300" y="54">Windows Server 2022</text><text x="300" y="75">DHCP + DNS · .10.10</text>
+<line x1="300" y1="84" x2="300" y2="124" stroke="#39ff14" stroke-width="3"/>
+<line x1="100" y1="124" x2="500" y2="124" stroke="#39ff14" stroke-width="3"/>
+<text x="315" y="116" class="lb" style="text-anchor:start">réseau interne 192.168.10.0/24</text>
+<line x1="100" y1="124" x2="100" y2="150" stroke="#39ff14" stroke-width="3"/><line x1="300" y1="124" x2="300" y2="150" stroke="#39ff14" stroke-width="3"/><line x1="500" y1="124" x2="500" y2="150" stroke="#39ff14" stroke-width="3"/>
+<rect x="30" y="150" width="140" height="68" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="100" y="172" class="t1">CLIENT1</text><text x="100" y="192">Windows 10</text><text x="100" y="210">IP auto</text>
+<rect x="230" y="150" width="140" height="68" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="300" y="172" class="t1">CLIENT2</text><text x="300" y="192">Windows 10</text><text x="300" y="210">IP auto</text>
+<rect x="430" y="150" width="140" height="68" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="500" y="172" class="t1">IMPRIMANTE</text><text x="500" y="192">réservation</text><text x="500" y="210">.10.150</text>
+</svg><figcaption>Schéma du labo : le serveur distribue les adresses (.100 à .200) et résout les noms du domaine entreprise.local.</figcaption></figure>
+<p class="term-title">Commandes de test sur les clients</p>
+<pre class="term"><span>C:\&gt;</span> ipconfig /release
+<span>C:\&gt;</span> ipconfig /renew
+<span>C:\&gt;</span> ipconfig /all
+<span>C:\&gt;</span> nslookup srv-ad01.entreprise.local
+<span>C:\&gt;</span> nslookup 192.168.10.10</pre></dd>
+<dt>Apports techniques et personnels</dt><dd>Je comprends le fonctionnement des échanges DHCP (DORA) et de la résolution DNS. J'ai appris à diagnostiquer méthodiquement, de la carte réseau jusqu'au service.</dd>
+<dt>Bilan</dt><dd>Je sais déployer et dépanner DHCP et DNS sous Windows Server. Prochaine étape : mettre en place la même chose sous Linux (isc-dhcp-server, Bind9) et ajouter un basculement DHCP.</dd>
+</dl>
+</article>
+
+<article class="card"><h3>PROJET 2 – Inventaire du parc avec OCS Inventory</h3>
+<span class="tag">OCS</span><span class="tag">GLPI</span><span class="tag">COLLECTIF (BINÔME)</span><span class="tag">1re ANNÉE</span>
+<dl>
+<dt>Contexte et besoin</dt><dd>Une entreprise doit connaître son parc informatique (postes, logiciels installés, matériel) pour le gérer et le maintenir. Faire l'inventaire à la main prend du temps et n'est jamais à jour. OCS Inventory collecte ces informations automatiquement grâce à des agents installés sur les postes.</dd>
+<dt>Environnement</dt><dd>Serveur OCS Inventory sur Debian (Apache, MariaDB, PHP), agents sur des postes Windows, remontée des données dans GLPI avec le plugin OCS Inventory NG.</dd>
+<dt>Ma contribution personnelle</dt><dd>J'ai installé et configuré le serveur OCS et déployé les agents sur les postes. Mon binôme s'est occupé de l'installation de GLPI ; nous avons fait ensemble la liaison OCS → GLPI et les tests.</dd>
+<dt>Difficultés et solutions</dt><dd><ul>
+<li>Des modules Perl manquaient à l'installation : je les ai installés d'après les messages d'erreur du script.</li>
+<li>Les agents ne remontaient rien : l'adresse du serveur était mal saisie (il faut <code>http://serveur/ocsinventory</code>). Après correction et ouverture du port 80, les postes sont apparus.</li></ul></dd>
+<dt>Résultat</dt><dd>Tous les postes du labo apparaissent dans OCS avec leur matériel et leurs logiciels, puis sont synchronisés dans GLPI.
+<figure class="schema"><svg viewBox="0 0 640 175" role="img" aria-label="Schéma : les agents des postes envoient l'inventaire au serveur OCS, qui est synchronisé avec GLPI">
+<defs><marker id="ar2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#39ff14"/></marker></defs>
+<rect x="10" y="30" width="150" height="80" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="85" y="56" class="t1">POSTES</text><text x="85" y="78">Windows</text><text x="85" y="98">agent OCS</text>
+<rect x="245" y="30" width="150" height="80" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="320" y="56" class="t1">SRV-OCS</text><text x="320" y="78">Debian 12</text><text x="320" y="98">OCS Inventory</text>
+<rect x="480" y="30" width="150" height="80" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="555" y="56" class="t1">GLPI</text><text x="555" y="78">plugin</text><text x="555" y="98">OCS Inventory NG</text>
+<line x1="162" y1="70" x2="242" y2="70" stroke="#39ff14" stroke-width="3" marker-end="url(#ar2)"/><text x="202" y="62" class="lb">HTTP</text>
+<line x1="397" y1="70" x2="477" y2="70" stroke="#39ff14" stroke-width="3" marker-end="url(#ar2)"/><text x="437" y="62" class="lb">synchro</text>
+<text x="202" y="145" class="lb">▲ MA PARTIE ▲</text><text x="555" y="145" class="lc">▲ BINÔME ▲</text><text x="437" y="168" class="lc">liaison et tests : ensemble</text>
+</svg><figcaption>Schéma de l'infrastructure et répartition du travail dans le binôme.</figcaption></figure></dd>
+<dt>Apports et bilan</dt><dd>J'ai découvert l'installation d'une application web complète sous Linux et l'importance de la gestion de parc. Travailler en binôme m'a appris à répartir les tâches et à documenter pour que l'autre puisse reprendre.</dd>
+</dl></article>
+
+<article class="card"><h3>PROJET 3 – Mise en place de serveurs web</h3>
+<span class="tag">WEB</span><span class="tag">APACHE</span><span class="tag">HTTPS</span><span class="tag">INDIVIDUEL</span><span class="tag">2e ANNÉE</span>
+<dl>
+<dt>Contexte et besoin</dt><dd>L'entreprise souhaite héberger elle-même deux sites : un intranet pour les salariés et un site vitrine. Les sites doivent être accessibles par leur nom et les échanges doivent être chiffrés.</dd>
+<dt>Environnement</dt><dd>Debian 12 en machine virtuelle sur Proxmox, serveur web Apache 2, DNS du projet 1 pour les noms de domaine.</dd>
+<dt>Ma contribution personnelle</dt><dd><ul>
+<li>Installation d'Apache et création de deux hôtes virtuels (<code>intranet.entreprise.local</code> et <code>www.entreprise.local</code>).</li>
+<li>Ajout des enregistrements DNS correspondants.</li>
+<li>Activation de HTTPS avec un certificat auto-signé (OpenSSL) et redirection automatique de HTTP vers HTTPS.</li>
+<li>Réglage des droits sur les dossiers des sites (<code>www-data</code>).</li></ul></dd>
+<dt>Difficultés et solutions</dt><dd><ul>
+<li>Les deux noms affichaient la page par défaut d'Apache : j'ai désactivé le site par défaut (<code>a2dissite 000-default</code>) et vérifié la directive <code>ServerName</code>.</li>
+<li>HTTPS ne répondait pas : le module SSL n'était pas activé (<code>a2enmod ssl</code>).</li></ul></dd>
+<dt>Résultat</dt><dd>Les deux sites sont accessibles depuis les clients, chacun avec son nom, en HTTPS. Le navigateur affiche un avertissement car le certificat est auto-signé : en production, il faudrait un certificat signé par une autorité.
+<figure class="schema"><svg viewBox="0 0 640 230" role="img" aria-label="Schéma : le client résout le nom du site auprès du DNS puis se connecte en HTTPS au serveur Apache hébergé sur Proxmox">
+<defs><marker id="ar3" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#39ff14"/></marker></defs>
+<rect x="10" y="95" width="150" height="70" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="85" y="122" class="t1">CLIENT</text><text x="85" y="146">navigateur</text>
+<rect x="250" y="8" width="170" height="56" fill="#14143a" stroke="#00f0ff" stroke-width="3"/><text x="335" y="30" class="t1">SRV-AD01</text><text x="335" y="52">DNS (projet 1)</text>
+<polyline points="85,93 85,36 246,36" fill="none" stroke="#39ff14" stroke-width="3" marker-end="url(#ar3)"/><text x="160" y="28" class="lb">1. nom ?</text>
+<line x1="162" y1="130" x2="228" y2="130" stroke="#39ff14" stroke-width="3" marker-end="url(#ar3)"/><text x="194" y="122" class="lb">2. web</text><text x="194" y="152" class="lb">HTTPS</text>
+<rect x="230" y="84" width="400" height="140" fill="none" stroke="#00f0ff" stroke-width="3" stroke-dasharray="8 6"/><text x="240" y="104" class="lc" style="text-anchor:start">PROXMOX</text>
+<rect x="245" y="112" width="370" height="102" fill="#14143a" stroke="#ff2e97" stroke-width="3"/><text x="430" y="134" class="t1">VM DEBIAN 12 · APACHE 2</text>
+<rect x="258" y="146" width="168" height="56" fill="#0b0b1e" stroke="#00f0ff" stroke-width="2"/><text x="342" y="170">intranet</text><text x="342" y="192" class="lc" style="font-size:15px">/var/www/intranet</text>
+<rect x="434" y="146" width="168" height="56" fill="#0b0b1e" stroke="#00f0ff" stroke-width="2"/><text x="518" y="170">www (vitrine)</text><text x="518" y="192" class="lc" style="font-size:15px">/var/www/vitrine</text>
+</svg><figcaption>Le client demande l'adresse du site au DNS, puis se connecte en HTTPS à l'hôte virtuel correspondant.</figcaption></figure>
+<p class="term-title">Extrait de configuration : /etc/apache2/sites-available/intranet.conf</p>
+<pre class="term">&lt;VirtualHost *:80&gt;
+    ServerName intranet.entreprise.local
+    Redirect permanent / https://intranet.entreprise.local/
+&lt;/VirtualHost&gt;
+
+&lt;VirtualHost *:443&gt;
+    ServerName intranet.entreprise.local
+    DocumentRoot /var/www/intranet
+    SSLEngine on
+    SSLCertificateFile    /etc/ssl/certs/intranet.crt
+    SSLCertificateKeyFile /etc/ssl/private/intranet.key
+&lt;/VirtualHost&gt;</pre></dd>
+<dt>Apports et bilan</dt><dd>Je sais configurer Apache avec plusieurs sites et HTTPS. Le projet m'a montré le lien entre les services (DNS, web, certificats). À améliorer : utiliser un vrai certificat (Let's Encrypt) et mettre en place un pare-feu sur le serveur.</dd>
+</dl></article>
+</section>
+
+<section id="stage">
+<h2>Stages</h2>
+<article class="card"><h3>Hôtel du Département des Bouches-du-Rhône – stage de BTS SIO</h3>
+<span class="tag">COLLECTIVITÉ</span><span class="tag">SISR</span><span class="tag">SUPPORT</span>
+<dl>
+<dt>Contexte</dt><dd>Stage au sein de la direction des systèmes d'information du Département, qui gère le parc informatique de nombreux agents répartis sur plusieurs sites.</dd>
+<dt>Missions</dt><dd><ul>
+<li>Support utilisateurs de niveau 1 et 2 à partir des tickets GLPI.</li>
+<li>Préparation et déploiement de postes : installation de l'image système, intégration au domaine, installation des logiciels métiers.</li>
+<li>Gestion de comptes dans Active Directory : création, déverrouillage, réinitialisation de mots de passe.</li>
+<li>Rédaction de procédures pour l'équipe.</li></ul></dd>
+<dt>Outils utilisés</dt><dd>GLPI, Active Directory, outil de prise en main à distance, outil de déploiement d'images.</dd>
+<dt>Mon rôle et mes actions</dt><dd>Je prenais en charge les tickets qui m'étaient attribués, de l'appel à l'utilisateur jusqu'à la clôture avec une description de la solution. J'ai aussi préparé des postes pour de nouveaux agents et rédigé une procédure de préparation de poste.</dd>
+<dt>Apports techniques et personnels</dt><dd>J'ai vu comment fonctionne un service informatique d'une grande structure : priorisation des tickets, procédures, travail en équipe. J'ai gagné en autonomie et en aisance avec les utilisateurs.</dd>
+</dl>
+<p><small>Informations publiées avec l'accord de l'entreprise, sans donnée confidentielle.</small></p></article>
+
+<article class="card"><h3>Société Compass – stage de 6 semaines (Terminale Bac Pro)</h3>
+<span class="tag">SUPPORT N1/N2</span><span class="tag">POSTES</span><span class="tag">INVENTAIRE</span>
+<dl>
+<dt>Missions</dt><dd>Support utilisateurs de niveau 1 et 2, inventaire du matériel, masterisation de postes, rangement du matériel.</dd>
+<dt>Mon rôle et mes actions</dt><dd>J'ai aidé les utilisateurs sur leurs problèmes courants (connexion, imprimantes, logiciels), mis à jour l'inventaire du matériel et préparé des postes à partir d'une image système (masterisation) avant leur remise aux utilisateurs.</dd>
+<dt>Ce que j'en retiens</dt><dd>Mon premier contact avec un service informatique en entreprise : j'ai appris à être rigoureux dans l'inventaire et à expliquer simplement une solution à un utilisateur.</dd>
+</dl></article>
+
+<article class="card"><h3>Entreprise de téléphonie – stage de 6 semaines (Bac Pro)</h3>
+<span class="tag">DIAGNOSTIC</span><span class="tag">RÉPARATION</span><span class="tag">CONSEIL CLIENT</span>
+<dl>
+<dt>Missions</dt><dd>Réparation de téléphones, diagnostic de pannes, remplacement de pièces, conseil aux clients.</dd>
+<dt>Exemple de démarche</dt><dd>Symptôme : écran noir après une chute. Diagnostic : le téléphone sonne et vibre, donc la carte mère fonctionne ; un écran de test s'allume correctement. Solution : remplacement du bloc écran, puis tests complets (tactile, luminosité, appareil photo) devant le client.</dd>
+<dt>Ce que j'en retiens</dt><dd>Une méthode de diagnostic par élimination, que j'applique aujourd'hui aux pannes informatiques et réseau.</dd>
+</dl></article>
+</section>
+
+<section id="synthese">
+<h2>Tableau de synthèse</h2>
+<p>Correspondance entre mes réalisations et les blocs de compétences du BTS SIO.</p>
+<table class="synth">
+<tr><th>Réalisation</th><th>Gérer le patrimoine</th><th>Répondre aux incidents</th><th>Présence en ligne</th><th>Mode projet</th><th>Mettre à dispo un service</th><th>Dév. pro</th></tr>
+<tr><td>Projet 1 – DHCP et DNS</td><td></td><td class="ok">■</td><td></td><td class="ok">■</td><td class="ok">■</td><td></td></tr>
+<tr><td>Projet 2 – OCS et GLPI</td><td class="ok">■</td><td></td><td></td><td class="ok">■</td><td class="ok">■</td><td></td></tr>
+<tr><td>Projet 3 – Serveurs web</td><td></td><td></td><td class="ok">■</td><td class="ok">■</td><td class="ok">■</td><td></td></tr>
+<tr><td>Stage – Département 13</td><td class="ok">■</td><td class="ok">■</td><td></td><td></td><td class="ok">■</td><td class="ok">■</td></tr>
+<tr><td>Veille technologique</td><td></td><td></td><td></td><td></td><td></td><td class="ok">■</td></tr>
+<tr><td>Portfolio en ligne</td><td></td><td></td><td class="ok">■</td><td></td><td></td><td class="ok">■</td></tr>
+</table>
+</section>
+
+<section id="veille">
+<h2>Veille technologique</h2>
+<div class="card"><h3>Sujet : sécurité et segmentation des réseaux d'entreprise</h3>
+<p>Je suis attiré par la gestion des switchs et du réseau d'une entreprise. Ma veille porte donc sur la sécurisation du réseau local : VLAN et segmentation, contrôle d'accès 802.1X, protections des switchs (DHCP snooping, port security) et nouvelles vulnérabilités des équipements réseau.</p>
+<p>Intérêt professionnel : ces sujets sont au cœur du métier d'administrateur réseau, et ils préparent ma licence pro SARII. Un switch mal configuré peut laisser n'importe qui se brancher sur le réseau et intercepter des données : savoir l'éviter est une compétence attendue en entreprise.</p></div>
+<h3 class="px" style="font-size:12px;color:var(--cyan)">Sources</h3>
+<table><tr><th>Source</th><th>URL</th><th>Type</th><th>Fiabilité</th></tr>
+<tr><td>CERT-FR</td><td><a href="https://www.cert.ssi.gouv.fr">cert.ssi.gouv.fr</a></td><td>Alertes et avis de vulnérabilités</td><td>Centre gouvernemental de veille et d'alerte, opéré par l'ANSSI</td></tr>
+<tr><td>ANSSI</td><td><a href="https://cyber.gouv.fr">cyber.gouv.fr</a></td><td>Guides et notes techniques (ex : sécurisation des commutateurs)</td><td>Agence nationale de la sécurité des systèmes d'information</td></tr>
+<tr><td>Cisco Talos</td><td><a href="https://blog.talosintelligence.com">blog.talosintelligence.com</a></td><td>Recherche sur les menaces</td><td>Équipe de recherche d'un grand constructeur réseau</td></tr>
+<tr><td>Cybermalveillance.gouv.fr</td><td><a href="https://www.cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></td><td>Prévention et bonnes pratiques</td><td>Dispositif public national</td></tr></table>
+<div class="card" style="margin-top:24px"><h3>Collecte automatique – flux RSS</h3>
+<p>Agrégateur : <b>Feedly</b>. Flux suivis, classés par thème :</p>
+<ul><li>Vulnérabilités : flux des avis du CERT-FR</li><li>Alertes : flux des alertes du CERT-FR</li><li>Menaces : blog Cisco Talos</li></ul></div>
+<div class="card"><h3>Articles analysés</h3>
+<p><b>Article 1</b> – ANSSI, « Recommandations pour la sécurisation d'un commutateur », note technique du 24 juin 2016. <a href="https://messervices.cyber.gouv.fr/documents-guides/nt_commutateurs.pdf">Lien</a><br>
+<b>Résumé :</b> l'ANSSI liste les bonnes pratiques pour sécuriser un switch : désactiver les services et les ports inutilisés, administrer l'équipement uniquement en SSH depuis un VLAN dédié, protéger les ports avec la limitation d'adresses MAC, le DHCP snooping et la protection contre l'ARP spoofing, et journaliser les événements.<br>
+<b>Intérêt pour le SISR et mon avis :</b> c'est une vraie checklist que je peux appliquer sur Packet Tracer ou en entreprise. Même si elle date de 2016, les attaques qu'elle décrit restent d'actualité.</p>
+<p><b>Article 2</b> – J. Mouette, « Évolution de la sécurité défensive des réseaux locaux », SSTIC, juin 2022. <a href="https://www.sstic.org/media/SSTIC2022/SSTIC-actes/evolution_de_la_securite_des_lan/SSTIC2022-Article-evolution_de_la_securite_des_lan-mouette.pdf">Lien</a><br>
+<b>Résumé :</b> l'article retrace l'évolution des protections des réseaux locaux : de la simple séparation en VLAN jusqu'à l'authentification des équipements avant leur accès au réseau (802.1X) et au chiffrement des liens, et montre leurs limites quand elles sont mal déployées.<br>
+<b>Intérêt pour le SISR et mon avis :</b> il m'a fait comprendre que les VLAN seuls ne suffisent pas : il faut aussi contrôler qui se branche. C'est plus technique que l'article 1, mais il complète bien la note de l'ANSSI.</p>
+<p><b>Article 3</b> – Cisco Talos, « Active exploitation of Cisco IOS XE Software Web Management User Interface vulnerability », octobre 2023. <a href="https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/">Lien</a><br>
+<b>Résumé :</b> une faille critique dans l'interface web d'administration des équipements Cisco IOS XE permettait à un attaquant, sans mot de passe, de se créer un compte administrateur. Des milliers d'équipements exposés sur Internet ont été compromis. La recommandation immédiate était de désactiver l'interface web sur les équipements accessibles depuis Internet.<br>
+<b>Intérêt pour le SISR et mon avis :</b> cet exemple réel confirme le conseil de l'ANSSI : ne laisser aucune interface d'administration exposée et désactiver les services inutiles. Il montre aussi l'importance de suivre les alertes pour appliquer les correctifs rapidement.</p></div>
+</section>
+
+<section id="conclusion">
+<h2>Bilan final</h2>
+<div class="card">
+<p>Ces deux années de BTS SIO m'ont permis de passer des bases acquises en Bac Pro à une vraie pratique de l'administration systèmes et réseaux. Mes compétences les plus développées sont le <b>support utilisateurs</b>, les <b>services réseau</b> (DHCP, DNS, web) et la <b>virtualisation</b>.</p>
+<p>Mon stage au Département des Bouches-du-Rhône a été l'expérience la plus marquante : j'y ai découvert le fonctionnement d'une DSI et l'importance des procédures. Côté projets, la mise en place des serveurs web m'a appris à relier plusieurs services entre eux.</p>
+<p>Mes axes de progression sont les <b>scripts d'automatisation</b> (PowerShell, Bash), la <b>sauvegarde</b> et la <b>sécurité des réseaux</b>, en lien avec ma veille.</p>
+<p><b>Objectif à court terme :</b> obtenir mon BTS et intégrer la licence pro SARII en alternance.<br><b>À moyen terme :</b> devenir administrateur systèmes et réseaux.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card"><p>Email : <a href="mailto:mimounhamadi49@gmail.com">mimounhamadi49@gmail.com</a></p><p>Ville : Marseille (13003)</p></div>
+</section>
+
+<footer>© 2026 HAMADI MIMOUN – GAME OVER ? INSERT COIN</footer>
+</body>
+</html>
